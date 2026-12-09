@@ -18,7 +18,15 @@ reporting-engine
 
 [//]: # (addons)
 
-This part will be replaced when running the oca-gen-addons-table script from OCA/maintainer-tools.
+Available addons
+----------------
+addon | version | maintainers | summary
+--- | --- | --- | ---
+[report_qweb_element_page_visibility](report_qweb_element_page_visibility/) | 20.0.1.0.0 |  | Report Qweb Element Page Visibility
+[report_qweb_parameter](report_qweb_parameter/) | 20.0.1.0.0 |  | Add new parameters for qweb templates in order to reduce field length and check minimal length
+[report_xlsx](report_xlsx/) | 20.0.1.0.1 |  | Base module to create xlsx report
+[report_xlsx_helper](report_xlsx_helper/) | 20.0.1.0.0 |  | Report xlsx helpers
+[sql_request_abstract](sql_request_abstract/) | 20.0.1.0.0 | <a href='https://github.com/legalsylvain'><img src='https://github.com/legalsylvain.png' width='32' height='32' style='border-radius:50%;' alt='legalsylvain'/></a> | Abstract Model to manage SQL Requests
 
 [//]: # (end addons)
 
